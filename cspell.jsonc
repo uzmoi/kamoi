@@ -8,6 +8,7 @@
     "iconify",
     "lefthook",
     "preact",
+    "reqwest",
     "rlib",
     "serde",
     "staticlib",
