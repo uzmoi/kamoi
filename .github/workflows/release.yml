@@ -47,17 +47,11 @@ jobs:
           cache: pnpm
 
       - name: Install Rust stable
-        # cSpell:ignore dtolnay
-        uses: dtolnay/rust-toolchain@stable
+        uses: actions-rust-lang/setup-rust-toolchain@2b1f5e9b395427c92ee4e3331786ca3c37afe2d7 # v1.16.0
         with:
-          targets: ${{ matrix.platform == 'macos-latest' &&
+          rust-src-dir: ./src-tauri
+          target: ${{ matrix.platform == 'macos-latest' &&
             'aarch64-apple-darwin,x86_64-apple-darwin' || '' }}
-
-      - name: Rust cache
-        # cSpell:ignore swatinem
-        uses: swatinem/rust-cache@c19371144df3bb44fab255c43d04cbc2ab54d1c4 # v2.9.1
-        with:
-          workspaces: "./src-tauri -> target"
 
       - run: pnpm install
 
