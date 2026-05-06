@@ -8,6 +8,7 @@
     "iconify",
     "kamoi",
     "lefthook",
+    "lzma",
     "preact",
     "reqwest",
     "rlib",
@@ -18,6 +19,7 @@
     "tsgo",
     "uzmoi",
     "vite",
-    "xlink"
+    "xlink",
+    "zstd"
   ]
 }
