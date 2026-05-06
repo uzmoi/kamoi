@@ -2027,7 +2027,7 @@ dependencies = [
 ]
 
 [[package]]
-name = "kou"
+name = "kamoi"
 version = "0.1.0"
 dependencies = [
  "reqwest",
